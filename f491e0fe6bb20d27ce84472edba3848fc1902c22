@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4fe6c021_7f9b92de",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 47388
+      },
+      "writtenOn": "2023-04-24T21:41:12Z",
+      "side": 1,
+      "message": "I think you can move this BUILD.gn file to under `third_party/android/platform/system`, which is still in fuchsia tree",
+      "revId": "f491e0fe6bb20d27ce84472edba3848fc1902c22",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
