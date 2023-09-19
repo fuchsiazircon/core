@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1afdbdd1_9894fc5a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5220
+      },
+      "writtenOn": "2023-09-19T09:31:45Z",
+      "side": 1,
+      "message": "What is this merging? I am not aware of any Fuchsia specific change in this repo. We should just roll core to the current origin/upstream/main",
+      "revId": "a7dff5b472021f5251c70fe1205cf2d7e4906067",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
