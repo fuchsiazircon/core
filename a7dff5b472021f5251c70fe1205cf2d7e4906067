@@ -16,6 +16,24 @@
       "message": "What is this merging? I am not aware of any Fuchsia specific change in this repo. We should just roll core to the current origin/upstream/main",
       "revId": "a7dff5b472021f5251c70fe1205cf2d7e4906067",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c1ab48e_43f64796",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35857
+      },
+      "writtenOn": "2023-09-19T17:47:13Z",
+      "side": 1,
+      "message": "It is actually a merge of origin/upstream/main, and I rewrote the commit message in an attempt to be more clear.",
+      "parentUuid": "1afdbdd1_9894fc5a",
+      "revId": "a7dff5b472021f5251c70fe1205cf2d7e4906067",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ],
   "submitRequirementResults": [
