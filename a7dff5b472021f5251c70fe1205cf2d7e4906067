@@ -34,6 +34,24 @@
       "parentUuid": "1afdbdd1_9894fc5a",
       "revId": "a7dff5b472021f5251c70fe1205cf2d7e4906067",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd60cac8_052c58c0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5220
+      },
+      "writtenOn": "2023-09-20T07:45:33Z",
+      "side": 1,
+      "message": "I do not get this still. There is no Fuchsia specific change on this repo that I can see. Both of the parent of the merge are in the history of origin/upstream/main\n\nI think this merge should not exist, and origin/main should be reset to origin/upstream/main\n\nDo you agree?",
+      "parentUuid": "7c1ab48e_43f64796",
+      "revId": "a7dff5b472021f5251c70fe1205cf2d7e4906067",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ],
   "submitRequirementResults": [
