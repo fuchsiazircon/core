@@ -52,6 +52,24 @@
       "parentUuid": "7c1ab48e_43f64796",
       "revId": "a7dff5b472021f5251c70fe1205cf2d7e4906067",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9fa937e1_b4c7f119",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35857
+      },
+      "writtenOn": "2023-09-20T18:21:03Z",
+      "side": 1,
+      "message": "Oh I see what you mean - this should have been a fast forward merge with no merge commit. I did it this way through gerrit since that\u0027s how you have to do it on android, because you can\u0027t push without gerrit...but you\u0027re saying we can just do normal git pushes in our world? Yeah we should do that, sorry for not realizing",
+      "parentUuid": "cd60cac8_052c58c0",
+      "revId": "a7dff5b472021f5251c70fe1205cf2d7e4906067",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ],
   "submitRequirementResults": [
