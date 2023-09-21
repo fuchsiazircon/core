@@ -70,6 +70,24 @@
       "parentUuid": "cd60cac8_052c58c0",
       "revId": "a7dff5b472021f5251c70fe1205cf2d7e4906067",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1f83c8d_a09fed0d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5220
+      },
+      "writtenOn": "2023-09-21T08:38:53Z",
+      "side": 1,
+      "message": "We couldn\u0027t do a fast forward merge, but we do not need to. We can put the hash of the commit in origin/upstream/main in the integration file. That\u0027s what I did.\n\nI\u0027ll ask infra to reset origin/main to origin/upstream/main",
+      "parentUuid": "9fa937e1_b4c7f119",
+      "revId": "a7dff5b472021f5251c70fe1205cf2d7e4906067",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ],
   "submitRequirementResults": [
